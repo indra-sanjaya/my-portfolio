@@ -153,17 +153,17 @@ export function AboutSection() {
               alt="Indra Sanjaya"
               fill
               sizes="(max-width: 1024px) 90vw, 340px"
-              className="object-cover grayscale contrast-125 transition-all duration-500 ease-out group-hover:grayscale-0 group-hover:scale-105"
+              className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
               style={{ objectPosition: '50% 80%' }}
               priority
             />
             <div className="absolute inset-0 bg-gradient-to-t from-background/95 via-background/65 via-18% to-transparent to-42% pointer-events-none" />
 
             {/* Viewfinder corners, the same hazard accent used on the articles */}
-            <span className="pointer-events-none absolute top-3 left-3 size-4 border-t-2 border-l-2 border-hazard" />
-            <span className="pointer-events-none absolute top-3 right-3 size-4 border-t-2 border-r-2 border-hazard" />
-            <span className="pointer-events-none absolute bottom-3 left-3 size-4 border-b-2 border-l-2 border-hazard" />
-            <span className="pointer-events-none absolute bottom-3 right-3 size-4 border-b-2 border-r-2 border-hazard" />
+            <span className="pointer-events-none absolute top-3 left-3 size-4 transition-all duration-300 ease-out group-hover:size-6 motion-reduce:transition-none border-t-2 border-l-2 border-hazard" />
+            <span className="pointer-events-none absolute top-3 right-3 size-4 transition-all duration-300 ease-out group-hover:size-6 motion-reduce:transition-none border-t-2 border-r-2 border-hazard" />
+            <span className="pointer-events-none absolute bottom-3 left-3 size-4 transition-all duration-300 ease-out group-hover:size-6 motion-reduce:transition-none border-b-2 border-l-2 border-hazard" />
+            <span className="pointer-events-none absolute bottom-3 right-3 size-4 transition-all duration-300 ease-out group-hover:size-6 motion-reduce:transition-none border-b-2 border-r-2 border-hazard" />
 
             <div className="absolute inset-x-0 bottom-0 p-6">
               <p className="text-lg font-semibold text-foreground">Indra Sanjaya</p>
